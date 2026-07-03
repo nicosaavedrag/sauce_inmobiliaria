@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD Usuarios - Sauce Inmobiliaria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-dashboard">
+    <header class="header-principal">
+        <h1>Sauce - Gestión de Usuarios</h1>
+        <a href="dashboard.php" class="btn-ver-mas">Volver al Panel</a>
+    </header>
+
+    <main class="dashboard-main">
+        <section class="seccion-tabla">
+            <div class="header-tabla">
+                <h3>Listado de Usuarios</h3>
+                <button class="btn-buscar">Nuevo Usuario</button>
+            </div>
+            <table class="tabla-gestion">
+                <thead>
+                    <tr>
+                        <th>RUT</th>
+                        <th>Nombre</th>
+                        <th>Tipo</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/usuarios.js"></script>
+</body>
+</html>

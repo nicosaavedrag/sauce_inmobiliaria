@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Propiedad - Sauce Inmobiliaria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header-principal">
+        <div class="logo">
+            <a href="index.html" style="color: white; text-decoration: none;"><h1>Sauce Inmobiliaria</h1></a>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="detalle-main">
+        <section class="encabezado-detalle">
+            <p class="codigo-propiedad">Cód: C0125457</p>
+            <h2>Casa Sector El Milagro, La Serena</h2>
+            <p class="precio-principal">$154.000.000</p>
+        </section>
+
+        <section class="galeria-seccion" aria-label="Galería de imágenes">
+            <div class="foto-principal">
+                <img src="img/casa-san-joaquin.jpeg" alt="Imagen principal del inmueble">
+            </div>
+            <div class="fotos-miniatura">
+                <img src="img/living.jpg" alt="Interior 1">
+                <img src="img/cocina.jpg" alt="Cocina">
+                <img src="img/patio.jpg" alt="Patio trasero"> <img src="img/estacionamiento.jpg" alt="Estacionamiento">
+            </div>
+        </section>
+
+        <div class="contenido-dos-columnas">
+            <section class="info-tecnica">
+                <h3>Descripción</h3>
+                <p class="texto-descripcion">
+                    Hermosa propiedad ubicada en uno de los sectores más exclusivos de La Serena. 
+                    Cuenta con excelente conectividad y cercanía a colegios y centros comerciales.
+                </p>
+
+                <div class="especificaciones-grid">
+                    <div class="dato"><strong>Área Construida:</strong> 140 m²</div>
+                    <div class="dato"><strong>Dormitorios:</strong> 4</div>
+                    <div class="dato"><strong>Baños:</strong> 3</div>
+                    <div class="dato"><strong>Área Total Terreno:</strong> 250 m²</div>
+                    <div class="dato"><strong>Precio en UF:</strong> 4.100 UF</div>
+                    <div class="dato"><strong>Fecha Publicación:</strong> 17/04/2026</div>
+                </div>
+
+                <h3>La propiedad cuenta con:</h3>
+                <ul class="servicios-lista">
+                    <li>Bodega</li>
+                    <li>Estacionamiento</li>
+                    <li>Piscina</li>
+                    <li>Cocina amoblada</li>
+                    <li>Antejardín</li>
+                    <li>Logia</li>
+                    <li>Patio trasero</li>
+                </ul>
+            </section>
+
+            <aside class="sidebar-acciones">
+                <button class="btn-visita">Solicitar una Visita</button>
+                
+                <div class="mapa-placeholder">
+    <h4>Ubicación</h4>
+    <div class="google-maps-api">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13830.976413137541!2d-71.24717496347992!3d-29.92926837287849!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9691ca5f50b86a25%3A0x30db1257e20c232b!2sSan%20Joaqu%C3%ADn%2C%20La%20Serena%2C%20Coquimbo!5e0!3m2!1ses-419!2scl!4v1776438647892!5m2!1ses-419!2scl" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación de la propiedad en Google Maps">
+        </iframe>
+    </div>
+</div>
+
+                <div class="compartir-redes">
+                    <p>Compartir en:</p>
+                    <div class="iconos-redes">
+                        <span>Facebook</span> | <span>Instagram</span> | <span>WhatsApp</span>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sauce Inmobiliaria - Tu hogar en la Región de Coquimbo</p>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const params = new URLSearchParams(location.search);
+            const tipo = (params.get('tipo') || 'casa').toLowerCase();
+
+            const catalogo = {
+                casa: {
+                    codigo: 'C0125457',
+                    titulo: 'Casa Sector El Milagro, La Serena',
+                    precio: '$154.000.000',
+                    mainImg: 'img/casa-san-joaquin.jpeg',
+                    thumbs: ['img/living.jpg','img/cocina.jpg','img/patio.jpg','img/estacionamiento.jpg'],
+                    descripcion: 'Hermosa propiedad ubicada en uno de los sectores más exclusivos de La Serena. Cuenta con excelente conectividad y cercanía a colegios y centros comerciales.',
+                    especificaciones: [
+                        ['Área Construida','140 m²'],
+                        ['Dormitorios','4'],
+                        ['Baños','3'],
+                        ['Área Total Terreno','250 m²'],
+                        ['Precio en UF','4.100 UF'],
+                        ['Fecha Publicación','17/04/2026']
+                    ],
+                    servicios: ['Bodega','Estacionamiento','Piscina','Cocina amoblada','Antejardín','Logia','Patio trasero'],
+                    map: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13830.976413137541!2d-71.24717496347992!3d-29.92926837287849!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9691ca5f50b86a25%3A0x30db1257e20c232b!2sSan%20Joaqu%C3%ADn%2C%20La%20Serena%2C%20Coquimbo!5e0!3m2!1ses-419!2scl!4v1776438647892!5m2!1ses-419!2scl'
+                },
+                departamento: {
+                    codigo: 'D0043210',
+                    titulo: 'Departamento Sector Avenida del Mar, La Serena',
+                    precio: '$200.969.031',
+                    mainImg: 'img/departamento_avenidadelmar.jpg',
+                    thumbs: ['img/livingdepa.jpg','img/cocinadepa.jpg','img/terraza.jpg','img/estadepartamento.jpg'],
+                    descripcion: 'Departamento con vista al mar, excelente iluminación y accesos rápidos. Ideal para inversiones y vivienda permanente.',
+                    especificaciones: [
+                        ['Área Construida','85 m²'],
+                        ['Dormitorios','3'],
+                        ['Baños','2'],
+                        ['Área Total Terreno','85 m²'],
+                        ['Precio en UF','5.650 UF'],
+                        ['Fecha Publicación','10/05/2026']
+                    ],
+                    servicios: ['Ascensor','Bodega','Estacionamiento','Conserjería','Gimnasio'],
+                    map: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4315.8980030515!2d-71.2551626!3d-29.9092798!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9691ca4b040f14b1%3A0xa6e8b2d0d7e5277e!2sAvenida%20Del%20Mar%2C%20La%20Serena%2C%20Coquimbo!5e0!3m2!1ses-419!2scl!4v1779642511851!5m2!1ses-419!2scl'
+                },
+                terreno: {
+                    codigo: 'T0098877',
+                    titulo: 'Terreno Sector Pan de Azúcar, Coquimbo',
+                    precio: '$150.000.000',
+                    mainImg: 'img/terreno.jpg',
+                    thumbs: ['img/terreno1.jpg','img/terreno2.jpg','img/terreno3.jpg','img/ovalle.jpg'],
+                    descripcion: 'Amplio terreno apto para proyectos habitacionales o agrícolas, con buena topografía y acceso a servicios básicos.',
+                    especificaciones: [
+                        ['Área Construida','0 m²'],
+                        ['Dormitorios','0'],
+                        ['Baños','0'],
+                        ['Área Total Terreno','1.200 m²'],
+                        ['Precio en UF','4.200 UF'],
+                        ['Fecha Publicación','01/03/2026']
+                    ],
+                    servicios: ['Acceso vehicular','Cercanía a ruta principal','Conexión a electricidad cercana'],
+                    map: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27647.05239891922!2d-71.08808710817283!3d-29.982833947066165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x96903116bc8f34bd%3A0x403f82407b34982e!2sPan%20de%20Az%C3%BAcar%2C%20La%20Serena%2C%20Coquimbo!5e0!3m2!1ses-419!2scl!4v1779643409020!5m2!1ses-419!2scl'
+                }
+            };
+
+            const datos = catalogo[tipo] || catalogo.casa;
+
+            // actualizar encabezado
+            const codigoEl = document.querySelector('.codigo-propiedad');
+            const tituloEl = document.querySelector('.encabezado-detalle h2');
+            const precioEl = document.querySelector('.precio-principal');
+            if (codigoEl) codigoEl.textContent = 'Cód: ' + datos.codigo;
+            if (tituloEl) tituloEl.textContent = datos.titulo;
+            if (precioEl) precioEl.textContent = datos.precio;
+
+            // actualizar imágenes
+            const mainImgEl = document.querySelector('.foto-principal img');
+            if (mainImgEl) {
+                mainImgEl.src = datos.mainImg;
+                mainImgEl.alt = datos.titulo;
+            }
+            const thumbsEl = document.querySelector('.fotos-miniatura');
+            if (thumbsEl) {
+                thumbsEl.innerHTML = datos.thumbs.map(src => `<img src="${src}" alt="Miniatura">`).join('');
+            }
+
+            // descripción
+            const descEl = document.querySelector('.texto-descripcion');
+            if (descEl) descEl.textContent = datos.descripcion;
+
+            // especificaciones
+            const especGrid = document.querySelector('.especificaciones-grid');
+            if (especGrid) {
+                especGrid.innerHTML = datos.especificaciones.map(pair => `<div class="dato"><strong>${pair[0]}:</strong> ${pair[1]}</div>`).join('');
+            }
+
+            // servicios
+            const serviciosEl = document.querySelector('.servicios-lista');
+            if (serviciosEl) {
+                serviciosEl.innerHTML = datos.servicios.map(s => `<li>${s}</li>`).join('');
+            }
+
+            // mapa
+            const mapaIframe = document.querySelector('.google-maps-api iframe');
+            if (mapaIframe) mapaIframe.src = datos.map;
+        });
+    </script>
+</body>
+</html>

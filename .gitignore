@@ -1,0 +1,29 @@
+# Database credentials and sensitive files
+db_credentials.php
+config_local.php
+.env
+.env.local
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Node modules (if applicable)
+node_modules/
+package-lock.json
+
+# Uploads and cache (optional - comment if you want to include)
+# uploads/*
+# !uploads/.gitkeep

@@ -1,0 +1,542 @@
+:root {
+    --verde-oscuro: #1b4332;
+    --verde-esmeralda: #2d6a4f;
+    --verde-claro: #d8f3dc;
+    --verde-accion: #40916c;
+    --blanco: #ffffff;
+    --texto-oscuro: #081c15;
+    --borde: #b7e4c7;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4fcf7;
+    color: var(--texto-oscuro);
+}
+
+/* Header */
+.header-principal {
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: var(--verde-esmeralda);
+}
+
+/* Hero Section & Auth */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem;
+    gap: 2rem;
+    background-color: var(--verde-claro);
+}
+
+.banner-promocional {
+    flex: 2;
+    background: linear-gradient(135deg, var(--verde-esmeralda), var(--verde-accion));
+    color: var(--blanco);
+    padding: 3rem;
+    border-radius: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.autenticacion-panel {
+    flex: 1;
+    background-color: var(--blanco);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border: 1px solid var(--borde);
+}
+
+.autenticacion-panel form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.autenticacion-panel input {
+    padding: 0.5rem;
+    border: 1px solid var(--borde);
+    border-radius: 4px;
+}
+
+.btn-ingresar {
+    background-color: var(--verde-accion);
+    color: var(--blanco);
+    border: none;
+    padding: 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.btn-ingresar:hover {
+    background-color: var(--verde-oscuro);
+}
+
+.link-recuperar {
+    text-align: center;
+    color: var(--verde-esmeralda);
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+/* Buscador */
+.buscador-section {
+    padding: 2rem;
+    background-color: var(--blanco);
+    border-bottom: 2px solid var(--borde);
+}
+
+.formulario-buscador {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.formulario-buscador select {
+    padding: 0.5rem;
+    border: 1px solid var(--verde-esmeralda);
+    border-radius: 4px;
+    min-width: 150px;
+}
+
+.btn-buscar {
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Contenedores de Formulario */
+.contenedor-formulario {
+    display: flex;
+    justify-content: center;
+    padding: 3rem 1rem;
+}
+
+.card-form {
+    background: var(--blanco);
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(27, 67, 50, 0.1);
+    max-width: 600px;
+    width: 100%;
+    border-top: 5px solid var(--verde-esmeralda);
+}
+
+.card-form h2 {
+    color: var(--verde-oscuro);
+    margin-bottom: 1rem;
+}
+
+.grupo-input {
+    margin-bottom: 1.2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-input label {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--verde-esmeralda);
+}
+
+.grupo-input input, .grupo-input select {
+    padding: 0.7rem;
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.btn-primario {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--verde-oscuro);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-primario:hover {
+    background-color: var(--verde-accion);
+}
+
+/* Estilos Dashboard */
+.bg-dashboard {
+    background-color: #f0f7f4;
+}
+
+.dashboard-main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.grid-modulos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.modulo-card {
+    background: var(--blanco);
+    padding: 3rem 2rem;
+    text-align: center;
+    text-decoration: none;
+    color: var(--texto-oscuro);
+    border-radius: 10px;
+    border: 1px solid var(--borde);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.modulo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-color: var(--verde-esmeralda);
+}
+
+.modulo-card .icono {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.btn-salir {
+    background: #e63946;
+    color: white;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* Tablas de Gestión */
+.seccion-tabla {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.tabla-gestion {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.tabla-gestion th, .tabla-gestion td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--borde);
+}
+
+.tabla-gestion th {
+    background-color: var(--verde-claro);
+    color: var(--verde-oscuro);
+}
+
+/* Tags de Estado */
+.tag {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+.activa { background: #d1fae5; color: #065f46; }
+.pendiente { background: #fef3c7; color: #92400e; }
+
+/* Grid para formularios extensos */
+.form-ancho { max-width: 900px; margin: auto; }
+.grid-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+.full-width { grid-column: span 3; }
+.opciones-check {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: var(--verde-claro);
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Botones de acción */
+.btn-accion {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+.edit { background: var(--verde-accion); color: white; }
+.baja { background: #ef4444; color: white; }
+
+.hero-section {
+    display: flex; /* Mantiene los elementos uno al lado del otro */
+    gap: 20px;
+    padding: 2rem;
+    background-color: var(--verde-claro);
+}
+
+.banner-promocional {
+    flex: 2; /* Ocupa más espacio a la izquierda */
+    /* Aplicamos la imagen de fondo con un filtro oscuro para legibilidad */
+    background-image: linear-gradient(rgba(27, 67, 50, 0.6), rgba(27, 67, 50, 0.6)), url('img/propiedad_1.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 3rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 400px;
+}
+
+.autenticacion-panel {
+    flex: 1; /* Mantiene el login a la derecha */
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid var(--borde);
+}
+
+/* Contenedor principal de las fotos */
+.propiedades-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Crea 3 columnas iguales */
+    gap: 30px; /* Espacio entre las tarjetas */
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo de cada tarjeta */
+.tarjeta-propiedad {
+    background-color: #fff;
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.imagen-contenedor img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Recorta la imagen para que llene el espacio sin estirarse */
+    display: block;
+}
+
+.cuerpo-tarjeta {
+    padding: 15px 0;
+}
+
+.etiqueta-tipo {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.titulo-ubicacion {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.precio-texto {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+/* El botón rojo con sombra negra del dibujo */
+.btn-mockup-rojo {
+    display: inline-block;
+    background-color: #e63946; /* Color rojo */
+    color: white;
+    text-decoration: none;
+    padding: 8px 20px;
+    font-weight: bold;
+    border: 2px solid #000; /* Borde negro grueso */
+    box-shadow: 4px 4px 0px #000; /* Sombra sólida para efecto 2D */
+    align-self: flex-start;
+    transition: all 0.1s;
+}
+
+.btn-mockup-rojo:active {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0px #000;
+}
+
+/* Responsivo: Si la pantalla es pequeña, se ve 1 columna */
+@media (max-width: 768px) {
+    .propiedades-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Layout del Detalle */
+.detalle-main {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.encabezado-detalle {
+    margin-bottom: 2rem;
+    border-left: 5px solid var(--verde-esmeralda);
+    padding-left: 1rem;
+}
+
+.codigo-propiedad { color: #666; font-size: 0.9rem; }
+.precio-principal { font-size: 1.8rem; color: var(--verde-oscuro); font-weight: bold; }
+
+/* Galería */
+.galeria-seccion {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+.foto-principal img { width: 100%; height: 450px; object-fit: cover; border-radius: 8px; }
+.fotos-miniatura { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.fotos-miniatura img { width: 100%; height: 220px; object-fit: cover; border-radius: 4px; }
+
+/* Contenido Principal */
+.contenido-dos-columnas { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; }
+
+.especificaciones-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    background: var(--verde-claro);
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.servicios-lista {
+    column-count: 2;
+    padding-left: 20px;
+}
+
+/* Sidebar */
+.btn-visita {
+    width: 100%;
+    padding: 1.2rem;
+    background-color: var(--verde-oscuro);
+    color: white;
+    border: none;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.google-maps-api {
+    height: 300px;
+    background: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.mapa-placeholder h4 {
+    color: var(--verde-oscuro);
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.google-maps-api {
+    width: 100%;
+    height: 350px; /* Altura ideal para la visualización en escritorio */
+    background: #f0f0f0;
+    border-radius: 8px; /* Bordes suaves para mejor estética */
+    overflow: hidden; /* Obliga al mapa a respetar las esquinas redondeadas */
+    border: 1px solid var(--borde);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Ajuste para que el iframe llene el contenedor interno */
+.google-maps-api iframe {
+    display: block;
+}
+
+/* Estilos específicos para la recuperación */
+.enlaces-ayuda {
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.link-secundario {
+    color: var(--verde-esmeralda);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.link-secundario:hover {
+    text-decoration: underline;
+    color: var(--verde-oscuro);
+}
+
+/* Reutilizamos el diseño de tarjeta que ya definimos */
+.card-form p {
+    margin-bottom: 1.5rem;
+    color: #555;
+    line-height: 1.4;
+    font-size: 0.95rem;
+}
